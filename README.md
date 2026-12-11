@@ -27,12 +27,12 @@ I founded **[DekatLokal](https://dekatlokal.com)**, a platform that helps Indone
 
 ## 🛠️ Tech Stack
 
-| | |
-|:--|:--|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,threejs,html,css" alt="TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS, Three.js, HTML, CSS" height="40"> |
-| **Backend & Data** | <img src="https://skillicons.dev/icons?i=nodejs,laravel,php,supabase,postgres,mysql" alt="Node.js, Laravel, PHP, Supabase, PostgreSQL, MySQL" height="40"> |
-| **Cloud & Tools** | <img src="https://skillicons.dev/icons?i=vercel,cloudflare,aws,git,github,vscode" alt="Vercel, Cloudflare, AWS, Git, GitHub, VS Code" height="40"> |
-| **Design** | <img src="https://skillicons.dev/icons?i=figma" alt="Figma" height="40"> &nbsp; UI/UX · wireframes · prototypes · design systems |
+<table>
+  <tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,threejs,html,css" alt="TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS, Three.js, HTML, CSS" height="40"></td></tr>
+  <tr><td><b>Backend &amp; Data</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,laravel,php,supabase,postgres,mysql" alt="Node.js, Laravel, PHP, Supabase, PostgreSQL, MySQL" height="40"></td></tr>
+  <tr><td><b>Cloud &amp; Tools</b></td><td><img src="https://skillicons.dev/icons?i=vercel,cloudflare,aws,git,github,vscode" alt="Vercel, Cloudflare, AWS, Git, GitHub, VS Code" height="40"></td></tr>
+  <tr><td><b>Design</b></td><td><img src="https://skillicons.dev/icons?i=figma" alt="Figma" height="40" align="center"> &nbsp;UI/UX · wireframes · prototypes · design systems</td></tr>
+</table>
 
 ## 💡 What I Build
 
