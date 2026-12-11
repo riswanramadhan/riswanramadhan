@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d" xml:space="preserve">
+<title id="t">Riswan Ramadhan — Software Engineer &amp; Founder of DekatLokal</title>
+<desc id="d">Software engineer and digital product builder based in Makassar, Indonesia. Open for freelance and contract work.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1222"/><stop offset="1" stop-color="#070B16"/></linearGradient>
+<radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.28"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#818CF8" stop-opacity="0.26"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></radialGradient>
+<linearGradient id="nameGrad" gradientUnits="userSpaceOnUse" x1="290" y1="0" x2="600" y2="0"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#A5B4FC"/></linearGradient>
+<linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#818CF8"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/></pattern>
+<clipPath id="card"><rect width="1200" height="340" rx="24"/></clipPath>
+</defs>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+.drift2{animation:drift2 16s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(60px,30px)}}
+@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(-50px,-25px)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+.role{opacity:0;animation:role 15s ease-in-out infinite both}
+.r1{opacity:1;animation-delay:0s}.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}.r5{animation-delay:12s}
+@keyframes role{0%{opacity:0;transform:translateY(10px)}3%{opacity:1;transform:translateY(0)}17%{opacity:1;transform:translateY(0)}20%{opacity:0;transform:translateY(-10px)}100%{opacity:0;transform:translateY(-10px)}}
+.ln{animation:ln .45s ease-out both}
+.l1{animation-delay:.2s}.l2{animation-delay:.45s}.l3{animation-delay:.7s}.l4{animation-delay:.95s}.l5{animation-delay:1.2s}.l6{animation-delay:1.45s}.l7{animation-delay:1.7s}
+@keyframes ln{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:translateX(0)}}
+.cursor{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.drift,.drift2,.pulse,.role,.ln,.cursor{animation:none}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="340" fill="url(#bg)"/>
+<rect width="1200" height="340" fill="url(#grid)"/>
+<g class="drift"><circle cx="230" cy="40" r="300" fill="url(#glowA)"/></g>
+<g class="drift2"><circle cx="980" cy="320" r="320" fill="url(#glowB)"/></g>
+<rect width="1200" height="3" fill="url(#topLine)"/>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="339" rx="23.5" fill="none" stroke="#94A3B8" stroke-opacity="0.16"/>
+
+<!-- status pill -->
+<rect x="56" y="58" width="358" height="34" rx="17" fill="#10B981" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.35"/>
+<circle class="pulse" cx="77" cy="75" r="5" fill="none" stroke="#34D399" stroke-width="2"/>
+<circle cx="77" cy="75" r="5" fill="#34D399"/>
+<text class="mono" x="94" y="80" font-size="15" fill="#6EE7B7">Open for freelance &amp; contract work</text>
+
+<!-- name -->
+<text class="sans" x="54" y="160" font-size="62" font-weight="800" letter-spacing="-1.5" fill="#F8FAFC">Riswan <tspan fill="url(#nameGrad)">Ramadhan</tspan></text>
+
+<!-- rotating roles -->
+<text class="mono" x="58" y="213" font-size="24" font-weight="700" fill="#22D3EE">&gt;</text>
+<g class="sans" font-size="26" font-weight="500" fill="#E2E8F0">
+<text class="role r1" x="88" y="213">Software Engineer</text>
+<text class="role r2" x="88" y="213">Founder &amp; Lead Developer @ DekatLokal</text>
+<text class="role r3" x="88" y="213">Full-stack Web Developer</text>
+<text class="role r4" x="88" y="213">UI/UX &amp; Digital Product Designer</text>
+<text class="role r5" x="88" y="213">AI-assisted Software Builder</text>
+</g>
+
+<!-- meta row -->
+<g fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M65 277c-5-6-8-10-8-14a8 8 0 0 1 16 0c0 4-3 8-8 14z"/><circle cx="65" cy="263" r="2.6"/>
+<circle cx="306" cy="268" r="8"/><path d="M298 268h16M306 260c3 3 3 13 0 16M306 260c-3 3-3 13 0 16"/>
+</g>
+<text class="mono" x="82" y="273" font-size="15" fill="#94A3B8">Makassar, Indonesia</text>
+<text class="mono" x="272" y="273" font-size="15" fill="#475569">·</text>
+<text class="mono" x="322" y="273" font-size="15" fill="#94A3B8">riswan.dekatlokal.com</text>
+
+<!-- code window -->
+<rect x="690" y="40" width="470" height="260" rx="16" fill="#0E1628" fill-opacity="0.92" stroke="#94A3B8" stroke-opacity="0.18"/>
+<circle cx="714" cy="61" r="6" fill="#F87171"/><circle cx="734" cy="61" r="6" fill="#FBBF24"/><circle cx="754" cy="61" r="6" fill="#34D399"/>
+<text class="mono" x="925" y="66" font-size="13" fill="#64748B" text-anchor="middle">riswan.ts</text>
+<line x1="690" y1="82" x2="1160" y2="82" stroke="#94A3B8" stroke-opacity="0.14"/>
+<g class="mono" font-size="16">
+<text class="ln l1" x="716" y="114"><tspan fill="#C084FC">const</tspan><tspan fill="#67E8F9"> riswan</tspan><tspan fill="#CBD5E1"> = {</tspan></text>
+<text class="ln l2" x="736" y="140"><tspan fill="#93C5FD">role</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#86EFAC">"Software Engineer"</tspan><tspan fill="#CBD5E1">,</tspan></text>
+<text class="ln l3" x="736" y="166"><tspan fill="#93C5FD">base</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#86EFAC">"Makassar, ID"</tspan><tspan fill="#CBD5E1">,</tspan></text>
+<text class="ln l4" x="736" y="192"><tspan fill="#93C5FD">building</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#86EFAC">"DekatLokal"</tspan><tspan fill="#CBD5E1">,</tspan></text>
+<text class="ln l5" x="736" y="218"><tspan fill="#93C5FD">stack</tspan><tspan fill="#CBD5E1">: [</tspan><tspan fill="#86EFAC">"Next.js"</tspan><tspan fill="#CBD5E1">, </tspan><tspan fill="#86EFAC">"Astro"</tspan><tspan fill="#CBD5E1">, </tspan><tspan fill="#86EFAC">"Supabase"</tspan><tspan fill="#CBD5E1">],</tspan></text>
+<text class="ln l6" x="736" y="244"><tspan fill="#93C5FD">openToWork</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FBBF24">true</tspan><tspan fill="#CBD5E1">,</tspan></text>
+<text class="ln l7" x="716" y="270"><tspan fill="#CBD5E1">};</tspan></text>
+</g>
+<rect class="cursor" x="740" y="255" width="9" height="19" rx="1.5" fill="#22D3EE"/>
+</svg>
